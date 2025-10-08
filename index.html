@@ -3,7 +3,39 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>you are Hacked </title>
+    <title>You Are Hacked</title>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+            background: url('https://your-image-url.com/image.jpg') no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        .overlay {
+            background-color: rgba(0, 0, 0, 0.6);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.5em;
+            max-width: 800px;
+        }
+    </style>
     <script type="text/javascript">
         window.onload = function() {
             alert("Why did you scan this? Did you check the sender address? Sometimes this kind of message might be a scam. Please verify the sender address before you take action. Be careful, otherwise there is a chance to lose your finances. Connect with IT and HR Department and make confirmation about such emails.");
@@ -11,8 +43,9 @@
     </script>
 </head>
 <body>
-    <h1>Scam Awareness</h1>
-    <p>This page is intended to raise awareness about email scams and phishing attempts.</p>
+    <div class="overlay">
+        <h1>Scam Awareness</h1>
+        <p>This page is intended to raise awareness about email scams and phishing attempts. Always verify the sender before clicking links or scanning QR codes.</p>
+    </div>
 </body>
 </html>
-
